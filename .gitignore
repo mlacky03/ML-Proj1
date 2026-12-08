@@ -11,4 +11,8 @@ __pycache__/
 
 # Environment variables
 .env
-.csv
+
+# Data
+*.csv
+*.parquet
+*.zip
